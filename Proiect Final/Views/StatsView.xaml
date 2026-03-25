@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Proiect_Final.Views.StatsView">
+
+    <Border Stroke="#D9D9D9"
+            StrokeThickness="1"
+            StrokeShape="RoundRectangle 14"
+            Padding="12">
+
+        <VerticalStackLayout Spacing="8">
+            <Label Text="Statistici jurnal"
+                   FontSize="22"
+                   FontAttributes="Bold" />
+
+            <Label x:Name="CountLabel"
+                   Text="Total înregistrări: 0"
+                   FontSize="16" />
+
+            <Label x:Name="LatestDateLabel"
+                   Text="Ultima dată: -"
+                   FontSize="16" />
+
+            <Label x:Name="MoodLabel"
+                   Text="Ultima stare: -"
+                   FontSize="16" />
+        </VerticalStackLayout>
+    </Border>
+</ContentView>

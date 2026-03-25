@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Proiect_Final.Pages.DetailPage"
+    Title="Detalii">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Șterge" Clicked="OnDeleteToolbarClicked" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Image x:Name="EntryImage"
+                   Source="dotnet_bot.png"
+                   HeightRequest="150"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="TitleLabel"
+                   Text="Titlu"
+                   FontSize="28"
+                   FontAttributes="Bold" />
+
+            <Label x:Name="DateLabel"
+                   Text="Data"
+                   FontSize="16" />
+
+            <Label x:Name="MoodLabel"
+                   Text="Stare"
+                   FontSize="16"
+                   TextColor="DarkSlateBlue" />
+
+            <Label x:Name="TagsLabel"
+                   Text="Etichete"
+                   FontSize="16" />
+
+            <Border Stroke="#DDDDDD"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12"
+                    Padding="12">
+
+                <Label x:Name="ContentLabel"
+                       Text="Conținut"
+                       FontSize="18" />
+            </Border>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Text="Editează"
+                        Grid.Column="0"
+                        Clicked="OnEditClicked" />
+
+                <Button Text="Șterge"
+                        Grid.Column="1"
+                        Clicked="OnDeleteClicked" />
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

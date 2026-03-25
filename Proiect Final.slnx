@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Proiect Final/Proiect_Final.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
